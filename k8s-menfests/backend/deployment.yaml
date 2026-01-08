@@ -1,0 +1,44 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend-deployment
+  namespace: backend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: backend
+  template:
+    metadata:
+      labels:
+        app: backend
+    spec:
+      containers:
+      - name: backend
+        image: thedevopsengineer/day66-kubernetes:v1
+        ports:
+        - containerPort: 5000
+        env:
+        - name: MONGO_URI
+          valueFrom:
+            secretKeyRef:
+              name: mongo-secret
+              key: MONGO_URI
+        resources:
+          requests:
+            cpu: "200m"
+            memory: "256Mi"
+          limits:
+            cpu: "500m"
+            memory: "512Mi"
+        # --- CHANGED: HTTP ko TCP se replace kiya gaya hai ---
+        livenessProbe:
+          tcpSocket:     # Pehle httpGet tha, ab tcpSocket hai
+            port: 5000
+          initialDelaySeconds: 40
+          periodSeconds: 20
+        readinessProbe:
+          tcpSocket:     # Pehle httpGet tha, ab tcpSocket hai
+            port: 5000
+          initialDelaySeconds: 30
+          periodSeconds: 15

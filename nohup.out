@@ -1,0 +1,58 @@
+error: TYPE/NAME and list of ports are required for port-forward
+See 'kubectl port-forward -h' for help and examples
+Forwarding from 0.0.0.0:5000 -> 5000
+Forwarding from 0.0.0.0:3000 -> 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 5000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+Handling connection for 3000
+E0106 16:31:53.306486    1235 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get \"https://127.0.0.1:39677/api?timeout=32s\": dial tcp 127.0.0.1:39677: connect: connection refused"
+E0106 16:31:53.307486    1235 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get \"https://127.0.0.1:39677/api?timeout=32s\": dial tcp 127.0.0.1:39677: connect: connection refused"
+E0106 16:31:53.308980    1235 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get \"https://127.0.0.1:39677/api?timeout=32s\": dial tcp 127.0.0.1:39677: connect: connection refused"
+E0106 16:31:53.309242    1235 memcache.go:265] "Unhandled Error" err="couldn't get current server API group list: Get \"https://127.0.0.1:39677/api?timeout=32s\": dial tcp 127.0.0.1:39677: connect: connection refused"
+The connection to the server 127.0.0.1:39677 was refused - did you specify the right host or port?
+Forwarding from 0.0.0.0:5000 -> 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
+Handling connection for 5000
